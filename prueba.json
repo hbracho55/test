@@ -1,0 +1,6 @@
+{
+  "id": "cre-123",
+  "type": "VerifiableCredential",
+  "issuer": "did:veris:banco-estado",
+  "subject": { "nombre": "Juan Pérez", "renta": "1.5M" }
+}
